@@ -3,8 +3,8 @@ class Channelbar < Formula
   homepage "https://channelbar.app"
   license "Copyright © 2026 code.bio GmbH"
 
-  url "https://github.com/code-bio/homebrew-channelbar/releases/download/v1.5.0/channelbar-cli-1.5.0.tar.gz"
-  sha256 "21962453f917e3f868ad8cae441ccc30abd9a3864273246d9a5fd00a363aebee"
+  url "https://github.com/code-bio/homebrew-channelbar/releases/download/v1.6.0/channelbar-cli-1.6.0.tar.gz"
+  sha256 "93fd87cc06bb30105c1a45b5a56b86ce30cd559def23231f9cde0c6e5db8fa8f"
 
   depends_on :macos
 
